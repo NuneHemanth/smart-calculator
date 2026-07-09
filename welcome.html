@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Calculator</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(-45deg,#0f2027,#203a43,#2c5364,#1f1c2c);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Navbar */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(0,0,0,.25);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00ff99;
+}
+
+/* Sections */
+
+section{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:100px 10%;
+}
+
+.container{
+    max-width:1000px;
+    text-align:center;
+}
+
+h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 45px;
+    background:#00c853;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-size:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#00e676;
+    transform:scale(1.05);
+}
+
+/* Feature Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+
+.card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+/* Statistics */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.stat{
+    background:rgba(255,255,255,.08);
+    padding:30px;
+    border-radius:20px;
+}
+
+.stat h1{
+    color:#00ff99;
+    font-size:50px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,.2);
+    color:#ddd;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">🧮 Smart Calculator</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#statistics">Statistics</a></li>
+</ul>
+
+</nav>
+
+<!-- HOME -->
+
+<section id="home">
+
+<div class="container">
+
+<h1>🧮 Smart Calculator</h1>
+
+<p>
+
+Welcome to Smart Calculator — a fast, accurate, and modern calculator
+built to make everyday calculations simple. Whether you're a student,
+developer, engineer, or professional, our calculator provides reliable
+results with an elegant and easy-to-use interface.
+
+</p>
+
+<a href="index.html" class="btn">
+
+🚀 Launch Calculator
+
+</a>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section id="features">
+
+<div class="container">
+
+<h2>Why Choose Smart Calculator?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ Lightning Fast</h3>
+<p>Perform calculations instantly with smooth performance.</p>
+</div>
+
+<div class="card">
+<h3>🎯 Accurate</h3>
+<p>Reliable mathematical results every time.</p>
+</div>
+
+<div class="card">
+<h3>📱 Responsive</h3>
+<p>Works perfectly on desktop, tablet and mobile devices.</p>
+</div>
+
+<div class="card">
+<h3>🌙 Modern UI</h3>
+<p>Beautiful interface designed for a premium user experience.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Secure</h3>
+<p>Your calculations stay private and are never stored.</p>
+</div>
+
+<div class="card">
+<h3>🆓 Free Forever</h3>
+<p>Enjoy unlimited calculations anytime without any cost.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATISTICS -->
+
+<section id="statistics">
+
+<div class="container">
+
+<h2>Our Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h1>10M+</h1>
+<p>Calculations Completed</p>
+</div>
+
+<div class="stat">
+<h1>99.99%</h1>
+<p>Accuracy Rate</p>
+</div>
+
+<div class="stat">
+<h1>100K+</h1>
+<p>Happy Users</p>
+</div>
+
+<div class="stat">
+<h1>24/7</h1>
+<p>Available Anytime</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Smart Calculator | Fast • Accurate • Easy to Use
+
+</footer>
+
+</body>
+</html>
